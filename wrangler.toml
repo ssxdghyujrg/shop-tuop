@@ -1,0 +1,7 @@
+name = "telegram-shop"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "6bb15c0ecd29448b8fdba6866455a456"
